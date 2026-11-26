@@ -1,0 +1,54 @@
+# Virtual environments
+venv/
+venv*/
+.venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Local sensitive files & secrets
+.env
+.env.*
+!.env.example
+cookies.txt
+*.token
+*.pem
+*.key
+
+# Video & audio processing scratch files
+discard/
+outputs/
+*.mp4
+*.m4a
+*.wav
+*.mp3
+*.aac
+*.ass
+
+# Submodules / third party tools
+bgutil-provider/
+node_modules/
+npm-debug.log*
+
+# System & IDE files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Antigravity task / brain logs
+.system_generated/
+state/

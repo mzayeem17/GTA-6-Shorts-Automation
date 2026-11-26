@@ -1,0 +1,6 @@
+# Cursor Rules for GTA 6 Shorts Automation
+- Treat `gta_shorts/` as the primary production package.
+- Always use 1080x1920 (9:16 vertical) @ 60fps for video outputs.
+- Never place output media files directly in root; use `outputs/YYYY-MM-DD/`.
+- Temporary scratch files must go to `discard/`.
+- Ensure all dependencies in `requirements.txt` are clean and minimal.

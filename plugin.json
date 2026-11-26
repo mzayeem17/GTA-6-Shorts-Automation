@@ -1,0 +1,13 @@
+{
+  "name": "gta-shorts-automation",
+  "displayName": "GTA 6 Shorts & Reels Automation",
+  "description": "Automated engine for generating viral 9:16 vertical shorts and reels from GTA 6 and open-world gameplay, featuring studio neural voiceover, ducked ambient tension beats, and word-synced kinetic subtitles.",
+  "version": "1.0.0",
+  "author": "Open Source Community",
+  "homepage": "https://github.com/example/gta6-shorts-automation",
+  "suggestedPrompts": [
+    "Create a 40-second GTA 6 secret money vault short from gameplay clips",
+    "Generate a 9:16 viral reel with kinetic Impact subtitles and Christopher neural voiceover",
+    "Build a Hinglish GTA 6 mission guide short with ducked tension background audio"
+  ]
+}
