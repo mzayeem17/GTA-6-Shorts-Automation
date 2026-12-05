@@ -38,8 +38,8 @@ This repository implements the **0.1% Viral Retention Architecture** observed ac
 
 ### 2. Clone & Install
 ```bash
-git clone https://github.com/your-username/gta6-shorts-automation.git
-cd gta6-shorts-automation
+git clone https://github.com/mzayeem17/GTA-6-Shorts-Automation.git
+cd GTA-6-Shorts-Automation
 pip install -r requirements.txt
 ```
 
