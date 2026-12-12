@@ -1,4 +1,4 @@
-edge-tts>=6.1.10
+edge-tts>=7.4.2
 faster-whisper>=1.0.0
 numpy>=1.26.0
 yt-dlp>=2024.08.01
